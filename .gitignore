@@ -1,0 +1,27 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# R Markdown and caches
+*_cache/
+*_files/
+.Rcache/
+
+# Compiled objects
+*.o
+*.so
+*.dll
+*.dylib
+
+# Generated outputs
+outputs/
+
+# Raw simulation files can be very large.
+# Remove the next line only when raw files are intentionally versioned.
+raw_results/*.csv
+
+# Operating-system files
+.DS_Store
+Thumbs.db

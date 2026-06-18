@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "Please cite this software and the associated article."
+title: "Code and data for Clustering Compresses Attractors in Watts-Strogatz Threshold Boolean Networks"
+type: software
+version: 1.0.0
+date-released: 2026-06-18
+authors:
+  - family-names: "Alqarni"
+    given-names: "Maram"
+  - family-names: "Cooper"
+    given-names: "Mark"
+  - family-names: "Donovan"
+    given-names: "Diane"
+  - family-names: "Lefevre"
+    given-names: "James"
+repository-code: "https://github.com/MaramAlqarni90/clustering-compresses-attractors"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Clustering Compresses Attractors in Watts-Strogatz Threshold Boolean Networks"
+  authors:
+    - family-names: "Alqarni"
+      given-names: "Maram"
+    - family-names: "Cooper"
+      given-names: "Mark"
+    - family-names: "Donovan"
+      given-names: "Diane"
+    - family-names: "Lefevre"
+      given-names: "James"
+  journal: "Journal of Complex Networks"
+  doi: "10.1093/comnet/cnag027"
+  year: 2026
